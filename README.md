@@ -187,7 +187,7 @@ __万能的祺爸的认知操作系统。不是语录合集，是可运行的教
 ## 安装
 
 ```bash
-npx skills add /path/to/qiba-skill
+npx skills add lilaboc/qiba-skill
 ```
 
 或者在 Claude Code 里：
